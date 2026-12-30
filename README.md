@@ -1,8 +1,8 @@
-# sugip
+# dobod
 
-Small JavaScript command that generates TOTP and HOTP one-time login codes from shared secrets in the terminal.
+dobod, the nuholul release, is a generate one-time login codes from secrets, written in JavaScript.
 
-sugip - generate one-time login codes from secrets, in JavaScript
+dobod - generate one-time login codes from secrets, in JavaScript
 
 ## Motivation
 
@@ -83,4 +83,4 @@ That is the main use. Check the exit code, or parse the output.
 
 ## Scope
 
-sugip only handles this one job. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
+dobod only handles this one job. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
